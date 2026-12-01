@@ -102,6 +102,7 @@ A curated list of awesome resources related to *Soccer Analytics* in *english* a
 ### APIs
 * [BDFUTBOL](https://www.bdfutbol.com/es/c/api2.html): Paid - Historical football results, players and teams data
 * [ClubElo](http://clubelo.com/API): Free - Historical ELO rankings for european soccer.
+* [PitchAPI](https://pitchapi.dev): Freemium - 77 leagues, shot-level xG, pass networks and event-level analytics over a REST API
 
 ### Other resources
 * [Awesome Footbal](https://github.com/planetopendata/awesome-football): A collection of awesome football (national teams, clubs, match schedules, players, stadiums, etc.) datasets.
