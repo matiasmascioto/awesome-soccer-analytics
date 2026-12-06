@@ -90,6 +90,7 @@ A curated list of awesome resources related to *Soccer Analytics* in *english* a
 * [engsoccerdata](https://github.com/jalapic/engsoccerdata): Free - .csv - English and European soccer results 1871-2017
 * [football.csv](https://footballcsv.github.io/): Free - .csv - Historical soccer results in .csv format
 * [football.db](http://openfootball.github.io/): Free - database - A free and open public domain football database & schema for use in any (programming) language (e.g. uses plain datasets).
+*  [Football & Basketball Results (Jingbifen)](https://github.com/marksixdata/football-basketball-results) - Daily-updated CSV results for 50 football competitions and 4 basketball leagues with English and Chinese team names, kickoff times and half-time scores (CC BY 4.0).
 * [Metrica Sports sample tracking and event data](https://github.com/metrica-sports/sample-data): Free - .csv - Sample tracking and event data.
 * [PlusMinusData](https://github.com/fmatano/PlusMinusData): Free - R package - Play by play data from espn.com and sofifa.com
 * [Rec.Sport.Soccer Statistics Foundation](http://www.rsssf.com/nersssf.html): Free- database - Historical league tables and football results
