@@ -34,6 +34,7 @@ A curated list of awesome resources related to *Soccer Analytics* in *english* a
 * [G.C. Analytics](https://www.gcanalytics.net/)
 * [Karun Singh](https://karun.in/blog/)
 * [North Yard Analytics](https://www.northyardanalytics.com/blog/)
+- [OddsFactory AI Research](https://oddsfactoryai.com/research)
 * [OptaPro](https://www.optasportspro.com/news-and-analysis/?_news_category=football)
 * [Proform AFC](https://proformanalytics.wordpress.com/)
 * [Soccermetrics](http://www.soccermetrics.net/blog)
