@@ -173,6 +173,8 @@ l)
 * [PySport](https://pysport.org/)
 * [Soccer event logger](https://torvaney.github.io/projects/tracker.html)
 
+- [Football Data Picks](https://footballdatapicks.com/en/tools/) - Free football data site in six languages with a corners probability calculator and referee yellow-card tables for 12 leagues.
+
 
 
 ## Twitter Accounts
